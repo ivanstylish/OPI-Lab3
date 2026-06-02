@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="0025d785-0eab-46fa-8b1e-58d7c875bf9c" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/jboss-cli-client.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/coordinate/mbean/ClickInterval.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/coordinate/mbean/ClickIntervalMBean.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/coordinate/mbean/JMXRegistration.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/coordinate/mbean/PointsCounter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/coordinate/mbean/PointsCounterMBean.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/log/server.log.2025-12-08" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build.properties" beforeDir="false" afterPath="$PROJECT_DIR$/build.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build.xml" beforeDir="false" afterPath="$PROJECT_DIR$/build.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/history.bat" beforeDir="false" afterPath="$PROJECT_DIR$/history.bat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/jakarta.jakartaee-api-10.0.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/lib/compile/jakarta.jakartaee-api-10.0.0.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/junit-platform-console-standalone-1.10.0.jar" beforeDir="false" afterPath="$PROJECT_DIR$/lib/test/junit-platform-console-standalone-1.10.0.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/song/feeling.wav" beforeDir="false" afterPath="$PROJECT_DIR$/song/feeling.wav" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/coordinate/bean/PointBean.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/coordinate/bean/PointBean.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/coordinate/bean/ResultBean.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/coordinate/bean/ResultBean.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/META-INF/persistence.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/META-INF/persistence.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/AreaCheckTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/AreaCheckTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/domain/configuration/mgmt-users.properties" beforeDir="false" afterPath="$PROJECT_DIR$/wildfly-37.0.1.Final/domain/configuration/mgmt-users.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/configuration/mgmt-groups.properties" beforeDir="false" afterPath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/configuration/mgmt-groups.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/configuration/mgmt-users.properties" beforeDir="false" afterPath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/configuration/mgmt-users.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/deployments/lab3-1.0.war" beforeDir="false" afterPath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/deployments/lab3-1.0.war" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/deployments/lab3-1.0.war.deployed" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/log/server.log" beforeDir="false" afterPath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/log/server.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/startup-marker" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/META-INF/MANIFEST.MF" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/beans.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/classes/META-INF/persistence.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/classes/org/coordinate/bean/ClockBean.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/classes/org/coordinate/bean/PointBean.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/classes/org/coordinate/bean/ResultBean$ResultDTO.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/classes/org/coordinate/bean/ResultBean.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/classes/org/coordinate/entity/Result.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/classes/org/coordinate/service/AreaCheck.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/faces-config.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/lib/checker-qual-3.49.3.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/lib/classmate-1.5.1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/lib/eclipselink-3.0.3.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/lib/hibernate-validator-7.0.1.Final.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/lib/jakarta.activation-2.0.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/lib/jakarta.annotation-api-2.1.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/lib/jakarta.el-4.0.2.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/lib/jakarta.el-api-5.0.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/lib/jakarta.enterprise.cdi-api-4.0.1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/lib/jakarta.enterprise.lang-model-4.0.1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/lib/jakarta.faces-3.0.3.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/lib/jakarta.inject-api-2.0.1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/lib/jakarta.interceptor-api-2.1.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/lib/jakarta.persistence-api-3.0.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/lib/jakarta.servlet.jsp.jstl-2.0.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/lib/jakarta.servlet.jsp.jstl-api-2.0.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/lib/jakarta.transaction-api-2.0.1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/lib/jakarta.validation-api-3.0.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/lib/jakarta.xml.bind-api-3.0.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/lib/jboss-logging-3.4.1.Final.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/lib/postgresql-42.7.7.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/lib/primefaces-13.0.0-jakarta.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/WEB-INF/web.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/errorPage/404.xhtml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/errorPage/500.xhtml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/index.xhtml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/main.xhtml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/resources/css/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wildfly-37.0.1.Final/standalone/tmp/vfs/temp/temp46a090720443aa86/content-80932490619ede4d/resources/js/main.js" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <task path="$PROJECT_DIR$">
+          <activation />
+        </task>
+        <projects_view>
+          <tree_state>
+            <expand />
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="AnnotationType" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/build.xml" root0="SKIP_HIGHLIGHTING" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="35D9Vmn5d9hUYEM5VwE4avBIzoA" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_ADD_EXTERNAL_FILES&quot;: &quot;true&quot;,
+    &quot;Downloaded.Files.Path.Enabled&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.Annotations&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.JavaDocs&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.Sources&quot;: &quot;false&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;jdk.selected.JAVA_MODULE&quot;: &quot;17&quot;,
+    &quot;last_opened_file_path&quot;: &quot;F:/web-pro/lab3-opi4&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.16747808&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2961222&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.externalResources&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;postgresql&quot;
+    ],
+    &quot;RunConfigurationTargetLRU&quot;: [
+      &quot;6725636f-3305-44c0-9c37-15f3a171c121&quot;,
+      &quot;d8e93ed2-2b58-4101-ad37-83c4fc3ef0ee&quot;
+    ]
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="org.coordinate.entity" />
+    </key>
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="F:\web-pro\Lab3\wildfly-37.0.1.Final\standalone\deployments" />
+      <recent name="F:\web-pro\Lab3\song" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="F:\web-pro\Lab3\lib\test" />
+      <recent name="F:\web-pro\Lab3\lib\compile" />
+      <recent name="F:\web-pro\Lab3\src\main\webapp\resources" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Gradle.Lab3 [build]">
+    <configuration name="lab3.sql" type="DatabaseScript" editBeforeRun="true" temporary="true" nameIsGenerated="true">
+      <script-file value="$PROJECT_DIR$/sql/lab3.sql" />
+      <script-mode>FILE</script-mode>
+      <data-source id="6725636f-3305-44c0-9c37-15f3a171c121" />
+      <data-source id="d8e93ed2-2b58-4101-ad37-83c4fc3ef0ee" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Lab3 [build]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value="build" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <method v="2" />
+    </configuration>
+    <configuration name="Lab3 [clean]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value="clean" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <method v="2" />
+    </configuration>
+    <configuration name="Lab3 [jar]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value="jar" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <method v="2" />
+    </configuration>
+    <configuration name="Lab3 [war]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value="war" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Gradle.Lab3 [build]" />
+        <item itemvalue="Gradle.Lab3 [clean]" />
+        <item itemvalue="Gradle.Lab3 [war]" />
+        <item itemvalue="Gradle.Lab3 [jar]" />
+        <item itemvalue="Database Script.lab3.sql" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="0025d785-0eab-46fa-8b1e-58d7c875bf9c" name="Changes" comment="" />
+      <created>1762633801561</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762633801561</updated>
+      <workItem from="1762633802654" duration="409000" />
+      <workItem from="1762634232500" duration="3808000" />
+      <workItem from="1762810624254" duration="2000" />
+      <workItem from="1762977999773" duration="3808000" />
+      <workItem from="1763122824234" duration="3999000" />
+      <workItem from="1763311086622" duration="592000" />
+      <workItem from="1763386636653" duration="14596000" />
+      <workItem from="1763535304452" duration="8302000" />
+      <workItem from="1763669302429" duration="5551000" />
+      <workItem from="1763674897616" duration="1022000" />
+      <workItem from="1763741977096" duration="1104000" />
+      <workItem from="1763743218615" duration="10613000" />
+      <workItem from="1763810636649" duration="1023000" />
+      <workItem from="1763924500726" duration="4395000" />
+      <workItem from="1763934218150" duration="5878000" />
+      <workItem from="1764051026794" duration="7687000" />
+      <workItem from="1764530649432" duration="12264000" />
+      <workItem from="1764647655899" duration="1177000" />
+      <workItem from="1764657891658" duration="3643000" />
+      <workItem from="1765018874309" duration="33000" />
+      <workItem from="1765215446204" duration="2761000" />
+      <workItem from="1765571146209" duration="15000" />
+      <workItem from="1765625591085" duration="4089000" />
+      <workItem from="1765804450469" duration="36000" />
+      <workItem from="1765818000641" duration="3000" />
+      <workItem from="1765821920859" duration="2337000" />
+      <workItem from="1765862599742" duration="701000" />
+      <workItem from="1765870321707" duration="58000" />
+      <workItem from="1765871199002" duration="30000" />
+      <workItem from="1766431563011" duration="71000" />
+      <workItem from="1766435882099" duration="14000" />
+      <workItem from="1766435913509" duration="454000" />
+      <workItem from="1766497958911" duration="164000" />
+      <workItem from="1766600456794" duration="46000" />
+      <workItem from="1766601565638" duration="159000" />
+      <workItem from="1777130533013" duration="658000" />
+      <workItem from="1777365704720" duration="6203000" />
+      <workItem from="1777982092445" duration="886000" />
+      <workItem from="1778704231800" duration="324000" />
+      <workItem from="1779301966734" duration="592000" />
+      <workItem from="1779393957911" duration="20849000" />
+      <workItem from="1779524386337" duration="6065000" />
+      <workItem from="1779726627744" duration="3234000" />
+      <workItem from="1779823383031" duration="1217000" />
+      <workItem from="1780130915796" duration="1025000" />
+      <workItem from="1780323392901" duration="1181000" />
+      <workItem from="1780324982692" duration="1282000" />
+      <workItem from="1780420415159" duration="309000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="com.intellij.fileTypeFactory" implementationName="*.bat" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
